@@ -1,4 +1,3 @@
-# Secret Driver
 
 It's possible to use another secret driver then sops, e.g. Hasicorp Vault.
 

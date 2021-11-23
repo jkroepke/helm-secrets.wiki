@@ -1,4 +1,3 @@
-# Usage and examples
 
 ```
 $ helm secrets help
